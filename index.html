@@ -1,4 +1,87 @@
-Home 
-About
-Skills 
-Contact 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student project about cyber safety, phishing awareness and safer online habits.">
+  <title>CyberAware | Cyber Security Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">盾</span> CyberAware</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#learn">Learn</a><a href="#checker">Phishing Demo</a>
+      <a href="#passwords">Password Safety</a><a href="#tips">Safety Tips</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BCA • Cyber Security Capstone Project</p>
+        <h1>Think before you <span>click.</span></h1>
+        <p>Learn simple ways to recognize suspicious messages, protect accounts and stay safer online.</p>
+        <a class="primary-btn" href="#checker">Try the phishing demo</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="shield">✓</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="float-tag tag-one">Privacy</span><span class="float-tag tag-two">Awareness</span>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading"><p class="eyebrow">01 / Understand the risks</p><h2>What is cyber security?</h2>
+        <p>Cyber security is the practice of protecting devices, networks, accounts and information from unauthorized access or misuse.</p></div>
+      <div class="cards">
+        <article class="info-card"><div class="card-icon">✉</div><h3>Phishing</h3><p>Fraudulent messages that try to trick people into revealing information or opening unsafe links.</p></article>
+        <article class="info-card"><div class="card-icon">🔐</div><h3>Account security</h3><p>Use unique passwords and multi-factor authentication to make accounts harder to compromise.</p></article>
+        <article class="info-card"><div class="card-icon">🛡</div><h3>Privacy</h3><p>Share only what is necessary and review app permissions and privacy settings regularly.</p></article>
+      </div>
+    </section>
+
+    <section class="section checker-section" id="checker">
+      <div class="section-heading"><p class="eyebrow">02 / Interactive learning demo</p><h2>Phishing message awareness checker</h2>
+        <p>Enter a fictional example message. The demo checks for common warning signs in the text you provide.</p></div>
+      <div class="checker-panel">
+        <label for="messageInput">Sample message</label>
+        <textarea id="messageInput" rows="5" placeholder="Example: Your account will be closed today. Verify your details immediately at http://example.invalid"></textarea>
+        <div class="checker-actions"><button class="primary-btn" id="checkButton">Check warning signs</button><button class="secondary-btn" id="sampleButton">Load sample</button></div>
+        <div id="result" class="result" aria-live="polite"><strong>Learning note</strong><p>This is an educational demo, not a security scanner. Do not paste passwords, private information or real confidential messages.</p></div>
+      </div>
+      <p class="small-note">The analysis runs in your browser. The text is not sent to a server or stored by this project.</p>
+    </section>
+
+    <section class="section" id="passwords">
+      <div class="section-heading"><p class="eyebrow">03 / Protect your accounts</p><h2>Password safety basics</h2></div>
+      <div class="two-column">
+        <div class="checklist">
+          <h3>Good habits</h3>
+          <ul><li>Use a long, unique password for each account.</li><li>Use a reputable password manager if appropriate.</li><li>Turn on multi-factor authentication.</li><li>Never share one-time passwords or verification codes.</li><li>Change a password if you believe it has been exposed.</li></ul>
+        </div>
+        <aside class="callout"><span class="callout-icon">✦</span><h3>Remember</h3><p>A legitimate support agent should not ask you to tell them your password or one-time verification code.</p></aside>
+      </div>
+    </section>
+
+    <section class="section" id="tips">
+      <div class="section-heading"><p class="eyebrow">04 / Everyday protection</p><h2>Five safer-online habits</h2></div>
+      <div class="tips-grid">
+        <div><b>01</b><h3>Check the sender</h3><p>Look carefully at the full email address or account name.</p></div>
+        <div><b>02</b><h3>Pause before clicking</h3><p>Unexpected urgency, prizes or threats are warning signs.</p></div>
+        <div><b>03</b><h3>Verify independently</h3><p>Visit an official app or website directly instead of using a message link.</p></div>
+        <div><b>04</b><h3>Update devices</h3><p>Install operating-system and app security updates.</p></div>
+        <div><b>05</b><h3>Back up important files</h3><p>Keep a safe backup of important school and personal work.</p></div>
+      </div>
+    </section>
+
+    <section class="section project-note">
+      <p class="eyebrow">About this student project</p><h2>Awareness is the first layer of defence.</h2>
+      <p>CyberAware is a front-end educational prototype created for academic learning. It demonstrates basic web development and explains common cyber-safety practices. It does not connect to external services or determine whether a real message is malicious.</p>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> CyberAware • BCA Cyber Security Project</span><span>Learn • Verify • Protect</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
