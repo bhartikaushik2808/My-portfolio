@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foodie – Food Delivery, Fast and Fresh</title>
+  <meta name="description" content="Order from the best local restaurants and get hot food delivered to your door.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="top">Foodie</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu"><span></span></label>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Login</a>
+        <a href="#contact" class="btn btn-primary">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hot food at your door in 30 minutes</h1>
+          <p>Order from your favorite local restaurants. Fresh meals, live tracking, no hidden fees.</p>
+          <a href="#menu" class="btn btn-primary btn-lg">Order now</a>
+        </div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=70" alt="A table of freshly prepared dishes with vegetables and herbs" width="700" height="467">
+      </div>
+      <form class="container search-bar" action="#restaurants" aria-label="Find food near you">
+        <label for="loc" class="sr-only">Delivery address</label>
+        <input id="loc" type="text" placeholder="Enter your delivery address" required>
+        <label for="cat" class="sr-only">Category</label>
+        <select id="cat">
+          <option>All categories</option><option>Pizza</option><option>Burgers</option>
+          <option>Sushi</option><option>Indian</option><option>Desserts</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Find food</button>
+      </form>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories" aria-labelledby="cat-title">
+      <div class="container">
+        <h2 id="cat-title">Browse by category</h2>
+        <ul class="category-list">
+          <li><a href="#menu"><span aria-hidden="true">🍕</span>Pizza</a></li>
+          <li><a href="#menu"><span aria-hidden="true">🍔</span>Burgers</a></li>
+          <li><a href="#menu"><span aria-hidden="true">🍣</span>Sushi</a></li>
+          <li><a href="#menu"><span aria-hidden="true">🍛</span>Indian</a></li>
+          <li><a href="#menu"><span aria-hidden="true">🍜</span>Noodles</a></li>
+          <li><a href="#menu"><span aria-hidden="true">🍩</span>Desserts</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEATURED MENU WITH FILTERS (visual only) -->
+    <section class="section alt" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="menu-title">Featured dishes</h2>
+          <form class="filters" aria-label="Menu filters">
+            <label>Diet
+              <select><option>All</option><option>Vegetarian</option><option>Vegan</option></select>
+            </label>
+            <label>Price
+              <select><option>Any</option><option>Under $10</option><option>$10 – $20</option></select>
+            </label>
+            <label class="check"><input type="checkbox"> Free delivery</label>
+          </form>
+        </div>
+        <div class="grid grid-4">
+          <article class="card dish">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=70" alt="Pepperoni pizza with melted cheese" loading="lazy" width="500" height="333">
+            <div class="card-body">
+              <h3>Pepperoni Feast</h3><p class="muted">Pizza Palace</p>
+              <div class="row"><strong class="price">$12.99</strong><button class="btn btn-primary btn-sm" type="button">Add</button></div>
+            </div>
+          </article>
+          <article class="card dish">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=70" alt="Double cheeseburger with lettuce and tomato" loading="lazy" width="500" height="333">
+            <div class="card-body">
+              <h3>Smash Burger</h3><p class="muted">Burger Hub</p>
+              <div class="row"><strong class="price">$9.49</strong><button class="btn btn-primary btn-sm" type="button">Add</button></div>
+            </div>
+          </article>
+          <article class="card dish">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&q=70" alt="Assorted salmon and tuna sushi on a plate" loading="lazy" width="500" height="333">
+            <div class="card-body">
+              <h3>Sushi Platter</h3><p class="muted">Sushi World</p>
+              <div class="row"><strong class="price">$16.75</strong><button class="btn btn-primary btn-sm" type="button">Add</button></div>
+            </div>
+          </article>
+          <article class="card dish">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=70" alt="Bowl of rich Indian curry with rice" loading="lazy" width="500" height="333">
+            <div class="card-body">
+              <h3>Butter Curry</h3><p class="muted">Spice Route</p>
+              <div class="row"><strong class="price">$11.25</strong><button class="btn btn-primary btn-sm" type="button">Add</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESTAURANTS -->
+    <section class="section" id="restaurants" aria-labelledby="rest-title">
+      <div class="container">
+        <h2 id="rest-title">Top restaurants near you</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=70" alt="Warmly lit restaurant dining room" loading="lazy" width="600" height="400">
+            <div class="card-body">
+              <h3>Pizza Palace</h3><p class="muted">Italian · Pizza</p>
+              <p class="meta"><span class="rating">★ 4.8</span> 25–35 min · Free delivery</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=70" alt="Colorful glazed donuts on a counter" loading="lazy" width="600" height="400">
+            <div class="card-body">
+              <h3>Sweet Tooth</h3><p class="muted">Desserts · Bakery</p>
+              <p class="meta"><span class="rating">★ 4.6</span> 20–30 min · $1.99 delivery</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=70" alt="Wood-fired pizza fresh from the oven" loading="lazy" width="600" height="400">
+            <div class="card-body">
+              <h3>Fire &amp; Crust</h3><p class="muted">Pizza · Italian</p>
+              <p class="meta"><span class="rating">★ 4.7</span> 30–40 min · Free delivery</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="section offers" id="offers" aria-labelledby="offer-title">
+      <div class="container">
+        <h2 id="offer-title">Offers for you</h2>
+        <ul class="grid grid-3 offer-list">
+          <li><strong>30% off</strong> your first order</li>
+          <li><strong>Free delivery</strong> on orders above $20</li>
+          <li><strong>Buy 1 get 1</strong> on burgers every Friday</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews" aria-labelledby="rev-title">
+      <div class="container">
+        <h2 id="rev-title">What customers say</h2>
+        <div class="grid grid-3">
+          <figure class="card review">
+            <img src="https://i.pravatar.cc/80?img=47" alt="Portrait of Sarah M." width="64" height="64" loading="lazy">
+            <blockquote>“Ordering is easy and the food always arrives hot.”</blockquote>
+            <figcaption>Sarah M.</figcaption>
+          </figure>
+          <figure class="card review">
+            <img src="https://i.pravatar.cc/80?img=12" alt="Portrait of James L." width="64" height="64" loading="lazy">
+            <blockquote>“Great choice of restaurants and offers that are actually good.”</blockquote>
+            <figcaption>James L.</figcaption>
+          </figure>
+          <figure class="card review">
+            <img src="https://i.pravatar.cc/80?img=32" alt="Portrait of Priya S." width="64" height="64" loading="lazy">
+            <blockquote>“Support fixed my missing item in minutes. Love it.”</blockquote>
+            <figcaption>Priya S.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM + ASIDE -->
+    <section class="section alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-wrap">
+        <form class="contact-form" action="#" method="post">
+          <h2 id="contact-title">Get in touch</h2>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="jane@example.com" required>
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic"><option>Order help</option><option>Partner with us</option><option>Feedback</option></select>
+          <label for="msg">Message</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="How can we help?" required></textarea>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+        <aside class="app-box" aria-label="Get the app">
+          <h3>Get the Foodie app</h3>
+          <p>Track your order live and save your favorite restaurants.</p>
+          <ul>
+            <li>Live delivery tracking</li>
+            <li>Reorder in one tap</li>
+            <li>Exclusive app-only deals</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Foodie. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="mailto:hello@foodie.example">hello@foodie.example</a></li>
+          <li><a href="tel:+10000000000">+1 000 000 0000</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </nav>
+      <ul class="social">
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13 22v-8h3l.5-4H13V8c0-1 .3-2 2-2h1.6V2.5C16 2.4 15 2.3 14 2.3 11.500 2.300 9 3.800 9 7v3H6v4h3v8z"/></svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.800 3h3l-6.600 7.500L22 21h-6l-4.700-6.100L5.900 21h-3l7-8L2 3h6.200l4.300 5.600zm-1 16.200h1.700L7.300 4.700H5.500z"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
